@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#351016">
+  <meta name="description" content="CAPO Pizza Napoletana · Cucina Italiana. Pizza neapolitańska, makarony i włoska gościnność w sercu Lublina.">
+  <title>CAPO · Pizza Napoletana · Cucina Italiana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="topline"><span>NAPOLETANA NEL CUORE</span><span class="topline-center">LUBLIN · POLSKA</span><a href="https://www.instagram.com/capo_pizzeria/" target="_blank" rel="noreferrer">INSTAGRAM <b>↗</b></a></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="CAPO home"><span class="brand-main">CAP<span class="brand-o">O</span></span><span class="brand-sub">PIZZA NAPOLETANA · CUCINA ITALIANA</span></a>
+    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav" aria-label="Główna nawigacja">
+      <a href="#menu" data-pl="Menu" data-en="Menu">Menu</a>
+      <a href="#about" data-pl="Nasza filozofia" data-en="Our philosophy">Nasza filozofia</a>
+      <a href="#gallery" data-pl="Galeria" data-en="Gallery">Galeria</a>
+      <a href="#visit" data-pl="Znajdź nas" data-en="Find us">Znajdź nas</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" aria-label="Switch language">EN</button>
+      <a class="button button-small" href="tel:+48789262409" data-pl="Zadzwoń do nas" data-en="Call us">Zadzwoń do nas <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div><div class="hero-vignette"></div>
+      <div class="hero-inner">
+        <p class="kicker hero-kicker" data-pl="PIZZA NAPOLETANA · CUCINA ITALIANA" data-en="PIZZA NAPOLETANA · CUCINA ITALIANA">PIZZA NAPOLETANA · CUCINA ITALIANA</p>
+        <div class="hero-rule"><span></span><b>CAPO</b><span></span></div>
+        <h1 data-pl="Prawdziwy smak<br><em>Neapolu.</em>" data-en="A true taste of<br><em>Naples.</em>">Prawdziwy smak<br><em>Neapolu.</em></h1>
+        <p class="hero-copy" data-pl="Dobre składniki. Ciasto z charakterem. Włoska przyjemność, którą najlepiej dzielić przy jednym stole." data-en="Beautiful ingredients. Dough with character. Italian pleasure is best shared around one table.">Dobre składniki. Ciasto z charakterem. Włoska przyjemność, którą najlepiej dzielić przy jednym stole.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#menu" data-pl="Odkryj nasze menu" data-en="Explore the menu">Odkryj nasze menu <span>↓</span></a>
+          <a class="button button-outline" href="https://wolt.com/pl/pol/lublin/restaurant/capo-pizza-napoletana-cucina-italiana" target="_blank" rel="noreferrer" data-pl="Zamów online" data-en="Order online">Zamów online <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>PRZECHODNIA 4 · LUBLIN</span><span>FATTO CON PASSIONE</span></div>
+      <div class="hero-index">01 / 04</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="intro-side"><span class="vertical-label">IL GUSTO DI NAPOLI</span><span class="intro-number">01</span></div>
+      <div class="intro-copy">
+        <p class="eyebrow" data-pl="BENVE NUTI DA CAPO" data-en="BENVENUTI DA CAPO">BENVENUTI DA CAPO</p>
+        <h2 data-pl="Włoski klimat.<br><em>Lubelski adres.</em>" data-en="Italian spirit.<br><em>A Lublin address.</em>">Włoski klimat.<br><em>Lubelski adres.</em></h2>
+        <p data-pl="CAPO to miejsce stworzone wokół miłości do kuchni włoskiej. Zapraszamy na pizzę w stylu neapolitańskim, makarony i spokojne chwile przy stole — w samym sercu Lublina." data-en="CAPO is a place built around a love of Italian cuisine. Join us for Neapolitan-style pizza, pasta and unhurried moments at the table — in the heart of Lublin.">CAPO to miejsce stworzone wokół miłości do kuchni włoskiej. Zapraszamy na pizzę w stylu neapolitańskim, makarony i spokojne chwile przy stole — w samym sercu Lublina.</p>
+        <a class="underlink" href="#visit" data-pl="Odwiedź nas" data-en="Come visit us">Odwiedź nas <span>→</span></a>
+      </div>
+      <div class="intro-image">
+        <img src="https://img02.restaurantguru.com/c9ce-Restaurant-Pizzeria-Capo-interior.jpg" alt="Wnętrze restauracji CAPO w Lublinie" loading="lazy">
+        <span class="image-note">A TAVOLA, CON CAPO</span>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="menu-image">
+        <img src="https://imageproxy.wolt.com/assets/68e77ecd84261fa042b8f36a" alt="Pizza neapolitańska z menu CAPO" loading="lazy">
+        <div class="menu-image-caption"><span>FRESCA · SEMPLICE · ITALIANA</span><small>La pizza, fatta bene.</small></div>
+      </div>
+      <div class="menu-content">
+        <p class="eyebrow" data-pl="DAL NOSTRO FORNO" data-en="FROM OUR KITCHEN">DAL NOSTRO FORNO</p>
+        <h2 data-pl="Prosto z serca<br><em>Włoch.</em>" data-en="Straight from the<br><em>heart of Italy.</em>">Prosto z serca<br><em>Włoch.</em></h2>
+        <p class="menu-lead" data-pl="Poznaj wybrane pozycje z naszego menu. Pełna oferta i aktualne ceny dostępne są w lokalu oraz w serwisie zamówień." data-en="Discover a selection from our menu. The full offering and current prices are available in the restaurant and on our ordering platform.">Poznaj wybrane pozycje z naszego menu. Pełna oferta i aktualne ceny dostępne są w lokalu oraz w serwisie zamówień.</p>
+        <div class="tabs" role="tablist" aria-label="Kategorie menu">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="pizza" data-pl="Pizza" data-en="Pizza">Pizza</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="antipasti" data-pl="Przystawki" data-en="Antipasti">Przystawki</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="pasta" data-pl="Makarony" data-en="Pasta">Makarony</button>
+        </div>
+        <div class="dishes" aria-live="polite">
+          <article class="dish"><div><h3>Pizza 2</h3><p>Sos pomidorowy, mozzarella fior di latte, grana padano, bazylia</p></div><b>37 zł</b></article>
+          <article class="dish"><div><h3>Pizza 7</h3><p>Sos pomidorowy, mozzarella fior di latte, spianata piccante, peperoncino</p></div><b>44 zł</b></article>
+          <article class="dish"><div><h3>Pizza Marinara</h3><p>Pomidor, czosnek, oregano, oliwa</p></div><b>—</b></article>
+        </div>
+        <p class="menu-footnote" data-pl="Wybrane pozycje. Menu i ceny mogą ulec zmianie — sprawdź aktualną ofertę." data-en="Selected dishes. Menu and prices may change — please check the current offering.">Wybrane pozycje. Menu i ceny mogą ulec zmianie — sprawdź aktualną ofertę.</p>
+        <a class="underlink" href="https://wolt.com/pl/pol/lublin/restaurant/capo-pizza-napoletana-cucina-italiana" target="_blank" rel="noreferrer" data-pl="Zobacz menu i zamów" data-en="View menu and order">Zobacz menu i zamów <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-bg"></div><div class="quote-overlay"></div>
+      <div class="quote-inner">
+        <p class="eyebrow light">LA FILOSOFIA CAPO</p>
+        <p class="quote-mark">“</p>
+        <h2 data-pl="Najlepsze chwile<br>zaczynają się<br><em>przy stole.</em>" data-en="The best moments<br>begin around<br><em>the table.</em>">Najlepsze chwile<br>zaczynają się<br><em>przy stole.</em></h2>
+        <p class="quote-bottom">BUON CIBO · BUONA COMPAGNIA</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="gallery-heading">
+        <div><p class="eyebrow">UN ASSAGGIO DI CAPO</p><h2 data-pl="Zobacz. Poczuj.<br><em>Spróbuj.</em>" data-en="See it. Feel it.<br><em>Taste it.</em>">Zobacz. Poczuj.<br><em>Spróbuj.</em></h2></div>
+        <a class="underlink" href="https://www.instagram.com/capo_pizzeria/" target="_blank" rel="noreferrer">Instagram <span>→</span></a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-large"><img src="https://imageproxy.wolt.com/assets/68e777282d43befffd2872c0" alt="Pizza z rukolą i prosciutto w CAPO" loading="lazy"><figcaption>INGREDIENTI SCELTI</figcaption></figure>
+        <figure><img src="https://imageproxy.wolt.com/assets/68e772ab67da5fad86959520" alt="Pizza marinara w stylu neapolitańskim" loading="lazy"><figcaption>SEMPLICE, PERFETTA</figcaption></figure>
+        <figure><img src="https://cdn.storage-cdn.top/przemekszczotko/images/capo-pizza-napoletana-cucina-i.jpg" alt="Wejście i ogródek CAPO w Lublinie" loading="lazy"><figcaption>CI VEDIAMO A LUBLIN</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="visit-image"><img src="https://cdn.storage-cdn.top/przemekszczotko/images/capo-pizza-napoletana-cucina-i.jpg" alt="Ogródek restauracji CAPO przy ulicy Przechodniej" loading="lazy"></div>
+      <div class="visit-content">
+        <p class="eyebrow light">VIENI A TROVARCI</p>
+        <h2 data-pl="Twoje miejsce<br><em>w Lublinie.</em>" data-en="Your place<br><em>in Lublin.</em>">Twoje miejsce<br><em>w Lublinie.</em></h2>
+        <div class="visit-detail"><span>INDIRIZZO</span><p>Pałac Parysów<br>ul. Przechodnia 4<br>20-003 Lublin, Polska</p></div>
+        <div class="visit-detail"><span>ORARI DI APERTURA</span><p>Poniedziałek – Czwartek&nbsp; 12:00–22:00<br>Piątek – Sobota&nbsp; 12:00–23:00<br>Niedziela&nbsp; 12:00–22:00</p></div>
+        <div class="visit-actions">
+          <a class="button button-gold" href="https://www.google.com/maps/search/?api=1&query=CAPO+Pizza+Napoletana+Przechodnia+4+Lublin" target="_blank" rel="noreferrer" data-pl="Wyznacz trasę" data-en="Get directions">Wyznacz trasę <span>↗</span></a>
+          <a class="button button-light-outline" href="tel:+48789262409" data-pl="Zadzwoń: 789 262 409" data-en="Call: +48 789 262 409">Zadzwoń: 789 262 409</a>
+        </div>
+        <p class="hours-note">Godziny i dane kontaktowe należy potwierdzić z restauracją przed publikacją.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <a class="brand brand-footer" href="#home"><span class="brand-main">CAP<span class="brand-o">O</span></span><span class="brand-sub">PIZZA NAPOLETANA · CUCINA ITALIANA</span></a>
+      <p data-pl="Ciasto, ogień i włoska gościnność.<br>Do zobaczenia przy stole." data-en="Dough, fire and Italian hospitality.<br>See you at the table.">Ciasto, ogień i włoska gościnność.<br>Do zobaczenia przy stole.</p>
+      <a class="footer-insta" href="https://www.instagram.com/capo_pizzeria/" target="_blank" rel="noreferrer">FOLLOW OUR STORY ON INSTAGRAM <span>↗</span></a>
+    </div>
+    <div class="footer-bottom"><span>© 2026 CAPO · LUBLIN</span><span>FATTO CON PASSIONE</span><a href="#home">NA GÓRĘ ↑</a></div>
+  </footer>
+</body>
+</html>
